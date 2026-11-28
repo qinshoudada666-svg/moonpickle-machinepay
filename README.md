@@ -39,3 +39,10 @@ npm test
 npm start
 # 打开 http://127.0.0.1:3466 使用交互式 HTTP 402 协议探测台
 ```
+
+
+---
+
+## 配套支付宝 SkillPay 技能包（已上线销售中）
+
+- **模型安检官·AI模型零执行安全审计（买断 ¥4.99）**：`https://skillpay.alipay.com/shelf/product?productId=P0806000215804787&merchantId=2088932932937573`
