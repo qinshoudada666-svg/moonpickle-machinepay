@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: moonpickle-machinepay
+    runtime: node
+    plan: free
+    buildCommand: npm install --omit=dev
+    startCommand: node src/server.mjs
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: NODE_VERSION
+        value: 24.15.0
