@@ -1,0 +1,9 @@
+node_modules/
+/.alipay-sandbox.json
+/.alipay-sandbox.*
+.env
+.env.*
+data/*.sqlite
+data/*.sqlite-wal
+data/*.sqlite-shm
+*.log

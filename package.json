@@ -1,0 +1,14 @@
+﻿{
+  "name": "moonpickle-machinepay",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "MoonPickle Guard 402 — AI Agent 按次调用的模型安全审计 HTTP 402 接口（支付宝 Machine Pay 赛道参赛作品）",
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "alipay-sdk": "^4.14.0",
+    "express": "^5.1.0"
+  }
+}
